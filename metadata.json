@@ -1,0 +1,6 @@
+{
+  "name": "TravelGenie – Smart Travel Planning System",
+  "description": "Generative AI-powered smart travel planning system with age-aware itineraries, dynamic budgeting, interactive Leaflet maps, real-time translation, emergency assistance, and animated flight transitions.",
+  "requestFramePermissions": ["geolocation", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
